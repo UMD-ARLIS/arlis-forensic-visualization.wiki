@@ -10,23 +10,23 @@ Knowledge graphs impose explicit structure to data, exposing a wealth of informa
 
 ## Objective
 
-2022 ARLIS RISC interns will develop a series of visualization examples that can be stand-alone, organized into a workflow (e.g., dashboard), or establish how stand-alone visualizations might be used in research/analytic workflows for policy related decisions. Each example should establish how it supports the above reasoning types. Interns are encouraged to use public, robust, open-sources to their fullest extent, and encouraged to explore multiple languages and frameworks in implementing examples. In order to keep development centered on timely challenges   Python libraries for extracting essential information from news reports about events that will bootstrap larger endeavors for creating knowledge graphs. These multi-purpose libraries will utilize existing, open-source utilities, adapting them to extract information critical for indexing and lifting document data into larger ontologies. Examples include: extracting named organizations in ways that support authoritative indexing, sentiment-analysis like methods for establishing the severity of incidents, syntactical parsing for understand passive/active relationships (e.g., who did what to whom); and other specialized libraries specific to use cases. 
+2022 ARLIS RISC interns will develop a series of visualization examples that can be stand-alone, organized into a workflow (e.g., dashboard), or establish how stand-alone visualizations might be used in research/analytic workflows for policy related decisions. Each example should establish how it supports the above reasoning types. Interns are encouraged to use public, robust, open-sources to their fullest extent, and encouraged to explore multiple languages and frameworks in implementing examples. In order to keep development centered on timely challenges, Project GA will focus on a Responsible AI use-case, using public data from the [Artificial Intelligence Incident Database (AIID)](https://incidentdatabase.ai/?lang=en). The AIID contains a corpus of news reports regarding incidents involving in AI that result in societal harm, broadly defined. This is a timely challenge for policy makers in understanding how AI should be governed within supply chain, utilities, media, and governments themselves.  
 
 ## Approach
 
-2022 ARLIS RISC Students will work with existing open-source libraries to develop modular, and highly customizable extraction libraries. We will use a growing corpus of news reports characterizing AI Incidents across the globe (see [AIID](https://incidentdatabase.ai/?lang=en)). Given the variety of different classes of AI Incidents and the timeliness of the topic for global policy, this will serve as our driving use-cases. All libraries will be tested within an existing NLP extraction pipeline, allowing for evaluation of libraries, as well as a method for testing their ease of deployment in similar pipelines developed using open-source capabilities. ARLIS RISC Interns will:
+2022 ARLIS RISC Students will work with existing open-source libraries to develop modular, and highly customizable visualization libraries. These libraries will be immediately valuable to the use-case (and to the AIID effort), and ideally, broadly generalizable for other related use-cases. We will use a growing corpus of news reports characterizing AI Incidents across the globe (see [AIID](https://incidentdatabase.ai/?lang=en)). To bootstrap and expedite experimentation Project GA will utilize existing visualization frameworks, to be determined (c.f. [Plotly/Dash](https://dash.plotly.com/introduction), [Ploty-r](https://plotly.com/r/), [D3.js](https://d3js.org/), [Apache Superset](https://superset.apache.org/)), as well as standalone libraries to meet specific needs (e.g., [LineUp](https://jku-vds-lab.at/tools/lineup/)). Project GA will also work directly with the AIID and potentially Analyst communities for needs documentation, in advance of visualization. ARLIS RISC Interns will:
 
 - Utilize open-source utilities 
 - Existing data available open source related to Artificial Intelligence Incidents 
-- Test the accuracy, reliability, and deployability of libraries within existing NLP pipelines
+- Experiment with importing AIID into Graph Databases to serve client visualizations (e.g., [Neo4j](https://neo4j.com/developer/graph-database/))
+- Bootstrap experimentation with existing visualization implementation examples (see REFS)
 
 ### Assumptions:
 
-1. 2022 ARLIS RISC interns will use existing utilities (e.g., [nltk](https://www.nltk.org/), [wordnet](https://wordnet.princeton.edu/))
+1. 2022 ARLIS RISC interns will use existing FOSS libraries (e.g., [Plotly/Dash](https://dash.plotly.com/introduction), [Ploty-r](https://plotly.com/r/), [D3.js](https://d3js.org/), [Apache Superset](https://superset.apache.org/)
 1. 2022 ARLIS RISC interns will work directly with AIID leadership to understand needs for knowledge management in the AI Incident Use-Case
 1. 2022 ARLIS RISC interns will have direct access to the AIID data through [public repositories](https://github.com/responsible-ai-collaborative/aiid)
-1. 2022 ARLIS RISC interns will have access to a working onology for Adversarial AI-related incidents (see [ATLAS](https://atlas.mitre.org/) w/ engagement from developers (MITRE) 
-1. 2022 ARLIS RISC interns will have access to [existing NLP processing pipelines](https://github.com/UMD-ARLIS/tika-document-ingest) and technical support from ARLIS staff.
+1. 2022 ARLIS RISC interns will have access to a working taxonomy for AI Incidents (i.e., [CSET](https://incidentdatabase.ai/taxonomy/cset)).
 
 ## Tasks:
 
@@ -45,8 +45,9 @@ Knowledge graphs impose explicit structure to data, exposing a wealth of informa
 
 
 ## References:
-1. [chinese-centric KG resources](https://github.com/shaoxiongji/knowledge-graphs)
-1. [general KG resources](https://github.com/sindresorhus/awesome#readme)
+1. [LineUp Example](https://github.com/UMD-ARLIS/DevSecOps_OpenSource)
+1. [Plotly Dash Example][(https://github.com/sindresorhus/awesome#readme](https://github.com/UMD-ARLIS/incubator-flagon-distill/tree/distill_toolkit_refactor/Dashboard)
+1. [Superset Example](https://github.com/UMD-ARLIS/superset)
 
 
 
