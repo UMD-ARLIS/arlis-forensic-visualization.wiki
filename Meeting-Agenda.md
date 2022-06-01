@@ -2,6 +2,7 @@ Wednesday, June 1, 2022
 - Introductions
 - Lunch and Learn?
 - Expectations
+     - Weekly meetings
      - Ideally have 1-2 working sessions a week
      - Due-Outs will be established at each meeting, and will be expected by the following meeting (subject to 
        the complexity of the Due-Out)
