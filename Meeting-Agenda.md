@@ -12,3 +12,4 @@ Wednesday, June 1, 2022
      - Go trough the Project Plan (found [here](https://github.com/UMD-ARLIS/arlis-forensic-visualization/wiki/2022-RISC-GA---Project-Plan))
      - Take a look at the AIID Repository (found [here](https://github.com/UMD-ARLIS/aiid)) 
      - Visit the AIID Website (found [here](https://incidentdatabase.ai/?lang=en))
+     - Bring questions and ideas to next weeks meeting
