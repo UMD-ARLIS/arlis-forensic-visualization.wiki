@@ -4,9 +4,9 @@ With an increased wealth of public reports about world events in both news and s
 ### Capability Gaps
 
 Knowledge graphs impose explicit structure to data, exposing a wealth of information that is traversable. However, consumers of this information within the policy domain may struggle to utilize programmatic methods for knowledge graph exploitation (i.e., [sparql](https://en.wikipedia.org/wiki/SPARQL#:~:text=SPARQL%20(pronounced%20%22sparkle%22%20%2F,Description%20Framework%20(RDF)%20format)) and understand fundamental principles of highly structured graph data (i.e., [RDF/OWL(https://www.w3.org/OWL/)). To realize effective, interoperable knowledge management and exploitation, data access and visualization must be simple, directable, and support research/analytical workflows that policy researchers use. Over a decade of research and lessons learned indicate that graph visualization remains a hard problem. Where acyclic directed network graphs can be easy to navigate within node-link visualizations (at small scales), the complexity of knowledge graphs require approaches that transform or abstract knowledge graphs in more simpler formats with less dimensionality. Furthermore, forensic visualizations must support different analytical workflows for different kinds of reasoning:
--Confirmatory Reasoning and Hypothesis Testing: A researcher has observed a trend from one source of data and seeks to find evidence that the same trend is true of other data. This requires being able to look for examples in a new dataset that confirm a trend or that provide a counter-example.
--Exploratory Reasoning: A researcher wants to establish and find new trends, and stumble upon information.
--Statistical Reasoning: A researcher wants to understand quantifiable base-rates and compare to new trends. The most robust type of statistical reasoning in Bayesian. 
+- Confirmatory Reasoning and Hypothesis Testing: A researcher has observed a trend from one source of data and seeks to find evidence that the same trend is true of other data. This requires being able to look for examples in a new dataset that confirm a trend or that provide a counter-example.
+- Exploratory Reasoning: A researcher wants to establish and find new trends, and stumble upon information.
+- Statistical Reasoning: A researcher wants to understand quantifiable base-rates and compare to new trends. The most robust type of statistical reasoning in Bayesian. 
 
 ## Objective
 
