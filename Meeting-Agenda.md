@@ -11,6 +11,10 @@ Wednesday, June 8, 2022
             take back control.
 - Updates since last week (what have you found, what are you having issues with)
 - Due Outs (to be determined during the meeting)
+     - Understand the taxonomies used by AIID (what are they? how are things organized?)
+          - Play around with the data (located [here](https://drive.google.com/drive/u/0/folders/1M8ajsIcqMx8BAAvPxOPKmhqdolJ9t0_h))
+     - Identify an area of interest.
+     - Engage in background research (some papers can be found [here](https://incidentdatabase.ai/research?lang=en))
 
 
 Wednesday, June 1, 2022
