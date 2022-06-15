@@ -1,3 +1,16 @@
+Wednesday, June 15, 2022
+- How have you addressed the RISC Roundup Questions/Feedback?
+- Updates on Neo4j or other visualization tools (Apache Superset may also be a good tool if you have a Mac)
+     - Any exploratory data visualizations so far?
+- Questions: Where do you feel stuck? 
+- Presentation this week:
+     - AIID
+          - Define Incidents
+          - Outline Taxonomy
+          - Give an example from the literature
+
+
+
 Wednesday, June 8, 2022
 - Lunch and Learn
 - Recap RISC Roundup
