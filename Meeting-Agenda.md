@@ -8,6 +8,9 @@ Wednesday, June 15, 2022
           - Define Incidents
           - Outline Taxonomy
           - Give an example from the literature
+- Due Outs
+     - Play around with the data in Neo4j/Apache superset (or the software of your choice)
+     - Lit review
 
 
 
